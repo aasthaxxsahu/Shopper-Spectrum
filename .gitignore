@@ -1,0 +1,6 @@
+__pycache__/
+.vscode/
+*.pyc
+
+models/cosine_sim.pkl
+models/product_similarity.pkl
