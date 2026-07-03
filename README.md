@@ -149,6 +149,8 @@ streamlit run app.py
 - Developed an interactive dashboard for customer analytics and recommendations.
 
 ---
+## Live demo
+https://shopper-spectrum-fnnyhmrp5z6fytfurimjet.streamlit.app/
 
 ## 👩‍💻 Developer
 
